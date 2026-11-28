@@ -2,7 +2,7 @@
   "id": "/",
   "name": "REDPAY",
   "short_name": "REDPAY",
-  "description": "REDPAY mobile web app",
+  "description": "REDPAY mobile banking app",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",
