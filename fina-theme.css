@@ -17,3 +17,6 @@ button:hover,.btn:hover,[type=submit]:hover,.primary-btn:hover,.action-btn:hover
 input,select,textarea{border-color:#f1d4d9}
 input:focus,select:focus,textarea:focus{outline:none;border-color:#e11d48;box-shadow:0 0 0 3px #e11d4818}
 a{color:#be123c}
+
+/* REDPAY: remove decorative text underlines site-wide */
+html body *:not(svg):not(path){text-decoration:none!important}
