@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "FreeCash Pay",
-  "short_name": "FreeCash Pay",
-  "description": "FreeCash Pay mobile web app",
+  "name": "REDPAY",
+  "short_name": "REDPAY",
+  "description": "REDPAY mobile web app",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",
@@ -10,8 +10,8 @@
     "standalone",
     "minimal-ui"
   ],
-  "background_color": "#f5f8f6",
-  "theme_color": "#083d2e",
+  "background_color": "#fff1f3",
+  "theme_color": "#9f1239",
   "orientation": "portrait",
   "icons": [
     {

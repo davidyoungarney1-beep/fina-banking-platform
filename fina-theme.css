@@ -1,4 +1,4 @@
-/* FreeCash Pay unified navy + electric-blue design system */
+/* REDPAY unified crimson and blush design system */
 :root{--fina-navy:#071b49;--fina-blue:#155be8;--fina-sky:#168ef7;--fina-pale:#f2f7ff;--fina-ink:#10234c;--fina-muted:#8290a7;--fina-line:#e1eaf6;--fina-green:#0cb879;--forest:#071b49;--green:#155be8;--mint:#eaf3ff;--ink:#10234c;--muted:#8290a7;--line:#e1eaf6;--paper:#f4f7fc;--navy:#071b49;--blue:#155be8;--blue2:#168ef7;--white:#fff;--pale:#f2f7ff}
 *{scrollbar-color:#9ab9ed #edf3fc}
 body{background-color:var(--fina-pale)}
@@ -6,3 +6,14 @@ button,.btn,[type=submit],.primary-btn,.action-btn{transition:transform .18s eas
 button:hover,.btn:hover,[type=submit]:hover,.primary-btn:hover,.action-btn:hover{filter:brightness(1.04)}
 input,select,textarea{border-color:var(--fina-line)}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--fina-sky);box-shadow:0 0 0 3px #168ef71a}
+/* REDPAY unified crimson and blush design system */
+:root{--fina-navy:#650b20;--fina-blue:#be123c;--fina-sky:#e11d48;--fina-pale:#fff1f3;--fina-ink:#351018;--fina-muted:#85636a;--fina-line:#f1d4d9;--fina-green:#be123c;--forest:#650b20;--green:#be123c;--mint:#ffe4e8;--ink:#351018;--muted:#85636a;--line:#f1d4d9;--paper:#fff5f6;--navy:#650b20;--blue:#be123c;--blue2:#e11d48;--white:#fff;--pale:#fff1f3}
+*{scrollbar-color:#e8a4b2 #fff0f2}
+body{background-color:#fff5f6;color:#351018}
+header{background:#650b20!important;color:#fff!important;border-color:#8f1235!important}
+header a,header strong{color:#fff!important}
+button,.btn,[type=submit],.primary-btn,.action-btn{transition:transform .18s ease,filter .18s ease,box-shadow .18s ease}
+button:hover,.btn:hover,[type=submit]:hover,.primary-btn:hover,.action-btn:hover{filter:brightness(1.04)}
+input,select,textarea{border-color:#f1d4d9}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#e11d48;box-shadow:0 0 0 3px #e11d4818}
+a{color:#be123c}
